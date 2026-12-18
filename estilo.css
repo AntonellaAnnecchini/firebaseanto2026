@@ -1,0 +1,432 @@
+
+/* IMPORTAR TIPOGRAFIAS */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 40px;
+
+    /* FONDO ANIMADO */
+    background: linear-gradient(
+        -45deg,
+        #33000e,
+        #800020,
+        #777777,
+        #292929,
+        #590018
+    );
+
+    background-size: 400% 400%;
+    animation: fondoAnimado 12s ease infinite;
+
+    color: #333;
+}
+
+/* ANIMACION DEL FONDO */
+@keyframes fondoAnimado {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 18px;
+
+    border-top: 6px solid #800020;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+
+    animation: aparecer 1s ease;
+}
+
+/* ANIMACION DEL CONTENEDOR */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    font-family: 'Cinzel', serif;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    color: #800020;
+
+    margin-bottom: 25px;
+
+    padding-bottom: 15px;
+
+    border-bottom: 3px solid #b0b0b0;
+
+    text-transform: uppercase;
+}
+
+/* SUBTITULOS */
+p {
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    color: #555555;
+
+    margin-bottom: 22px;
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    align-items: center;
+}
+
+/* CAMPOS DE ENTRADA */
+input {
+    flex: 1 1 150px;
+
+    min-width: 120px;
+
+    padding: 13px;
+
+    border: 1px solid #bdbdbd;
+
+    border-radius: 8px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    outline: none;
+
+    background-color: #f4f4f4;
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO AL SELECCIONAR UN CAMPO */
+input:focus {
+    border-color: #800020;
+
+    background-color: white;
+
+    box-shadow: 0 0 9px rgba(128, 0, 32, 0.25);
+
+    transform: translateY(-2px);
+}
+
+/* BOTON AGREGAR */
+button {
+    padding: 13px 27px;
+
+    background: linear-gradient(
+        135deg,
+        #800020,
+        #4d0013
+    );
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO DEL BOTON */
+button:hover {
+    background: linear-gradient(
+        135deg,
+        #a00030,
+        #65001b
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 15px rgba(128, 0, 32, 0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    input,
+    button {
+        width: 100%;
+    }
+}
+
+/* RESPETAR PREFERENCIAS DE MOVIMIENTO */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+
+/* IMPORTAR TIPOGRAFIAS */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 40px;
+
+    background: linear-gradient(
+        -45deg,
+        #33000e,
+        #800020,
+        #777777,
+        #292929,
+        #590018
+    );
+
+    background-size: 400% 400%;
+    animation: fondoAnimado 12s ease infinite;
+
+    color: #333;
+}
+
+/* FONDO ANIMADO */
+@keyframes fondoAnimado {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 18px;
+    border-top: 6px solid #800020;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+
+    animation: aparecer 1s ease;
+}
+
+/* ANIMACION DE APARICION */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITULO */
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    color: #800020;
+
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+
+    border-bottom: 3px solid #b0b0b0;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    margin-top: 20px;
+
+    background-color: white;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ENCABEZADOS */
+th {
+    background: linear-gradient(
+        135deg,
+        #800020,
+        #570018
+    );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 20px 25px;
+
+    text-align: center;
+
+    letter-spacing: 0.5px;
+}
+
+/* DATOS */
+td {
+    padding: 20px 25px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    color: #444;
+
+    border-bottom: 1px solid #dddddd;
+
+    white-space: nowrap;
+}
+
+/* FILAS ALTERNADAS */
+tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+tbody tr:hover {
+    background-color: #f2dce2;
+
+    transition: 0.3s;
+}
+
+/* ULTIMA FILA */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 14px 18px;
+        font-size: 12px;
+    }
+}
+
+/* RESPETAR PREFERENCIAS DE MOVIMIENTO */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
